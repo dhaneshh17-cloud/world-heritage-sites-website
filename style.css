@@ -1,0 +1,352 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: whitesmoke;
+  color: black;
+  line-height: 1.6;
+}
+
+header {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 24px 15px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+header p {
+  font-size: 14px;
+  color: lavender;
+}
+
+nav {
+  background-color: darkslateblue;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 13px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: white;
+  color: navy;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.section-box {
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.section-box h2 {
+  color: navy;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.section-box p {
+  margin-bottom: 10px;
+}
+
+.hero-banner {
+  background-color: aliceblue;
+  border: 1px solid lightsteelblue;
+  border-radius: 6px;
+  padding: 24px;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.hero-banner h2 {
+  color: navy;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: navy;
+  color: white;
+  text-decoration: none;
+  padding: 9px 16px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: steelblue;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.info-card {
+  flex: 1 1 280px;
+  background-color: ghostwhite;
+  border: 1px solid silver;
+  border-top: 4px solid navy;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+.info-card h3 {
+  color: navy;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.info-card ul,
+.section-box ol {
+  padding-left: 20px;
+}
+
+.info-card ul li,
+.section-box ol li {
+  margin-bottom: 6px;
+}
+
+.fact-box {
+  background-color: aliceblue;
+  border: 1px solid lightsteelblue;
+  border-left: 5px solid navy;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 4px;
+}
+
+.xml-preview {
+  background-color: ghostwhite;
+  border: 1px solid silver;
+  padding: 14px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: navy;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid silver;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: navy;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: aliceblue;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.filter-bar input[type="text"],
+.filter-bar select {
+  padding: 8px 10px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.filter-buttons {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-btn {
+  background-color: gainsboro;
+  color: navy;
+  border: 1px solid gray;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.filter-btn:hover,
+.filter-btn.active-btn {
+  background-color: navy;
+  color: white;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.gallery-card {
+  flex: 1 1 290px;
+  background-color: white;
+  border: 1px solid silver;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid lightgray;
+  margin-bottom: 10px;
+}
+
+.gallery-card h3 {
+  color: navy;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: lavender;
+  color: navy;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+.bookmark-btn {
+  margin-top: 10px;
+  background-color: whitesmoke;
+  color: navy;
+  border: 1px solid gray;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.bookmark-btn.saved {
+  background-color: navy;
+  color: white;
+  border-color: navy;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: navy;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.inline-options {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.inline-options label {
+  font-weight: normal;
+  color: black;
+}
+
+#form-message {
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 18px 15px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 22px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}

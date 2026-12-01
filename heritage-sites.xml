@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worldHeritageSites organization="UNESCO" totalListed="6">
+  <site id="WHS01" category="Cultural" yearInscribed="1983">
+    <name>Taj Mahal</name>
+    <location>Agra, Uttar Pradesh</location>
+    <country>India</country>
+    <significance>Ivory-white marble mausoleum built in the 17th century, representing the finest example of Mughal architecture.</significance>
+  </site>
+
+  <site id="WHS02" category="Cultural" yearInscribed="1987">
+    <name>The Great Wall</name>
+    <location>Northern China</location>
+    <country>China</country>
+    <significance>Historic military fortification spanning thousands of kilometers across northern China.</significance>
+  </site>
+
+  <site id="WHS03" category="Cultural" yearInscribed="1980">
+    <name>Historic Centre of Rome (Colosseum)</name>
+    <location>Rome</location>
+    <country>Italy</country>
+    <significance>Largest ancient Roman amphitheatre ever constructed, showcasing classical Roman engineering.</significance>
+  </site>
+
+  <site id="WHS04" category="Natural" yearInscribed="1981">
+    <name>Great Barrier Reef</name>
+    <location>Queensland</location>
+    <country>Australia</country>
+    <significance>World's most extensive coral reef ecosystem supporting extraordinary marine biodiversity.</significance>
+  </site>
+
+  <site id="WHS05" category="Mixed" yearInscribed="1983">
+    <name>Historic Sanctuary of Machu Picchu</name>
+    <location>Cusco Region</location>
+    <country>Peru</country>
+    <significance>15th-century Inca citadel renowned for dry-stone construction and rich Andean mountain biodiversity.</significance>
+  </site>
+
+  <site id="WHS06" category="Mixed" yearInscribed="2016">
+    <name>Khangchendzonga National Park</name>
+    <location>Sikkim</location>
+    <country>India</country>
+    <significance>Sacred Himalayan landscape integrating high-altitude ecosystems with indigenous Sikkimese traditions.</significance>
+  </site>
+</worldHeritageSites>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Visitor Inquiry | World Heritage Sites Information Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Visitor Inquiry &amp; Heritage Guide Form</h1>
+    <p>Submit Questions or Feedback About UNESCO World Heritage Sites</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Categories &amp; Locations</a></li>
+      <li><a href="significance.html">Historical Significance</a></li>
+      <li><a href="galleries.html">Galleries</a></li>
+      <li><a href="contact.html" class="active">Visitor Inquiry</a></li>
+      <li><a href="heritage-sites.xml">XML Data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    
+    <section class="section-box">
+      <h2>Heritage Inquiry Form (JavaScript Validation)</h2>
+      <p>Complete the form below. JavaScript validates your name, email format, category selection, and message length:</p>
+
+      <form id="heritageForm" action="#" method="post">
+        <div class="form-group">
+          <label for="visitorName">Full Name:</label>
+          <input type="text" id="visitorName" name="visitorName" placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="visitorEmail">Email Address:</label>
+          <input type="email" id="visitorEmail" name="visitorEmail" placeholder="example@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="favoriteSite">Preferred Heritage Category:</label>
+          <select id="favoriteSite" name="favoriteSite">
+            <option value="">-- Select Category --</option>
+            <option value="Cultural">Cultural Heritage</option>
+            <option value="Natural">Natural Heritage</option>
+            <option value="Mixed">Mixed Heritage</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Purpose of Visit:</label>
+          <div class="inline-options">
+            <label><input type="radio" name="purpose" value="Student Research" checked> Student Research</label>
+            <label><input type="radio" name="purpose" value="Travel Planning"> Travel Planning</label>
+            <label><input type="radio" name="purpose" value="General Interest"> General Interest</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Topics Interested In:</label>
+          <div class="inline-options">
+            <label><input type="checkbox" name="topic" value="Architecture"> Architecture</label>
+            <label><input type="checkbox" name="topic" value="Conservation"> Conservation</label>
+            <label><input type="checkbox" name="topic" value="History"> Ancient History</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="visitorFeedback">Your Message / Question:</label>
+          <textarea id="visitorFeedback" name="visitorFeedback" rows="4" placeholder="Write your question or feedback (minimum 10 characters)..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Inquiry</button>
+        <p id="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Information Website | Dhanesh Hemawani (BTTC26O1041) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

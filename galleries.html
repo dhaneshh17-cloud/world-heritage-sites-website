@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Galleries | World Heritage Sites Information Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>UNESCO World Heritage Galleries</h1>
+    <p>Visual Showcase of Cultural, Natural, and Mixed Heritage Sites</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Categories &amp; Locations</a></li>
+      <li><a href="significance.html">Historical Significance</a></li>
+      <li><a href="galleries.html" class="active">Galleries</a></li>
+      <li><a href="contact.html">Visitor Inquiry</a></li>
+      <li><a href="heritage-sites.xml">XML Data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>Explore Heritage Sites by Category</h2>
+      <p>
+        Filter sites by category or save your favorite locations.
+        <strong>Saved Favorites: <span id="bookmark-count">0</span></strong>
+      </p>
+
+      
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active-btn" onclick="filterGallery('all', this)">All Sites (6)</button>
+        <button type="button" class="filter-btn" onclick="filterGallery('cultural', this)">Cultural</button>
+        <button type="button" class="filter-btn" onclick="filterGallery('natural', this)">Natural</button>
+        <button type="button" class="filter-btn" onclick="filterGallery('mixed', this)">Mixed</button>
+      </div>
+
+      
+      <div class="gallery-grid">
+        <article class="gallery-card" data-category="cultural">
+          <img src="images/taj-mahal.jpg" alt="Taj Mahal in Agra, India">
+          <span class="badge">Cultural &bull; 1983</span>
+          <h3>Taj Mahal</h3>
+          <p><strong>Location:</strong> Agra, India</p>
+          <p>Built in 1632 by Emperor Shah Jahan, celebrated as a masterpiece of Mughal marble architecture.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+
+        <article class="gallery-card" data-category="cultural">
+          <img src="images/great-wall.jpg" alt="The Great Wall of China">
+          <span class="badge">Cultural &bull; 1987</span>
+          <h3>The Great Wall</h3>
+          <p><strong>Location:</strong> Northern China</p>
+          <p>Stretching over 21,000 km, this ancient fortification system defended Chinese empires for centuries.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+
+        <article class="gallery-card" data-category="cultural">
+          <img src="images/colosseum.jpg" alt="The Colosseum in Rome, Italy">
+          <span class="badge">Cultural &bull; 1980</span>
+          <h3>Roman Colosseum</h3>
+          <p><strong>Location:</strong> Rome, Italy</p>
+          <p>Completed in 80 AD, the iconic Flavian Amphitheatre is a landmark of Roman engineering.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+
+        <article class="gallery-card" data-category="natural">
+          <img src="images/great-barrier-reef.jpg" alt="Great Barrier Reef in Australia">
+          <span class="badge">Natural &bull; 1981</span>
+          <h3>Great Barrier Reef</h3>
+          <p><strong>Location:</strong> Queensland, Australia</p>
+          <p>The largest coral reef ecosystem on Earth, visible from space and rich in marine biodiversity.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+
+        <article class="gallery-card" data-category="mixed">
+          <img src="images/machu-picchu.jpg" alt="Machu Picchu in Peru">
+          <span class="badge">Mixed &bull; 1983</span>
+          <h3>Machu Picchu</h3>
+          <p><strong>Location:</strong> Cusco Region, Peru</p>
+          <p>A 15th-century Inca citadel blending dry-stone architecture with Andean mountain ecology.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+
+        <article class="gallery-card" data-category="mixed">
+          <img src="images/khangchendzonga.jpg" alt="Khangchendzonga National Park in Sikkim, India">
+          <span class="badge">Mixed &bull; 2016</span>
+          <h3>Khangchendzonga National Park</h3>
+          <p><strong>Location:</strong> Sikkim, India</p>
+          <p>Home to the world's third-highest peak, combining Himalayan glaciers and sacred heritage.</p>
+          <button type="button" class="bookmark-btn" onclick="toggleBookmark(this)">Save to Favorites</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Information Website | Dhanesh Hemawani (BTTC26O1041) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

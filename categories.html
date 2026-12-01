@@ -1,0 +1,147 @@
+<html>
+<html lang="en">
+
+<head>
+  <title>Categories &amp; Locations | World Heritage Sites Information Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>UNESCO Heritage Categories &amp; Locations</h1>
+    <p>Cultural, Natural, and Mixed World Heritage Sites Around the Globe</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html" class="active">Categories &amp; Locations</a></li>
+      <li><a href="significance.html">Historical Significance</a></li>
+      <li><a href="galleries.html">Galleries</a></li>
+      <li><a href="contact.html">Visitor Inquiry</a></li>
+      <li><a href="heritage-sites.xml">XML Data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>Three Main UNESCO Heritage Categories</h2>
+      <div class="card-row">
+        <article class="info-card">
+          <h3>Cultural Heritage</h3>
+          <p>Monuments, architectural works, sculptures, and archaeological sites of universal historical value.</p>
+          <ul>
+            <li>Taj Mahal (India)</li>
+            <li>The Great Wall (China)</li>
+            <li>Roman Colosseum (Italy)</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Natural Heritage</h3>
+          <p>Natural formations, geological structures, and habitats of endangered plant and animal species.</p>
+          <ul>
+            <li>Great Barrier Reef (Australia)</li>
+            <li>Kaziranga National Park (India)</li>
+            <li>Grand Canyon (USA)</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Mixed Heritage</h3>
+          <p>Landscapes that satisfy both cultural and natural criteria under the World Heritage Convention.</p>
+          <ul>
+            <li>Machu Picchu (Peru)</li>
+            <li>Khangchendzonga Park (India)</li>
+            <li>Mount Huangshan (China)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section-box">
+      <h2>UNESCO World Heritage Locations Table</h2>
+      <p>Use the search box or category dropdown below to filter the table dynamically using JavaScript:</p>
+
+      <div class="filter-bar">
+        <input type="text" id="tableSearch" onkeyup="filterLocationsTable()" placeholder="Search site or country...">
+        <select id="tableCategory" onchange="filterLocationsTable()">
+          <option value="all">All Categories</option>
+          <option value="cultural">Cultural</option>
+          <option value="natural">Natural</option>
+          <option value="mixed">Mixed</option>
+        </select>
+      </div>
+
+      <table id="locationsTable">
+        <thead>
+          <tr>
+            <th colspan="5">Summary of Featured UNESCO World Heritage Locations</th>
+          </tr>
+          <tr>
+            <th>Category</th>
+            <th>Site Name</th>
+            <th>Location / Country</th>
+            <th>Year Inscribed</th>
+            <th>Key Highlight</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-category="cultural">
+            <td><strong>Cultural</strong></td>
+            <td>Taj Mahal</td>
+            <td>Agra, India</td>
+            <td>1983</td>
+            <td>17th-century ivory-white marble mausoleum.</td>
+          </tr>
+          <tr data-category="cultural">
+            <td><strong>Cultural</strong></td>
+            <td>The Great Wall</td>
+            <td>Northern China</td>
+            <td>1987</td>
+            <td>Ancient stone and brick fortification system.</td>
+          </tr>
+          <tr data-category="cultural">
+            <td><strong>Cultural</strong></td>
+            <td>Roman Colosseum</td>
+            <td>Rome, Italy</td>
+            <td>1980</td>
+            <td>Largest ancient amphitheatre of Imperial Rome.</td>
+          </tr>
+          <tr data-category="natural">
+            <td><strong>Natural</strong></td>
+            <td>Great Barrier Reef</td>
+            <td>Queensland, Australia</td>
+            <td>1981</td>
+            <td>World's largest coral reef ecosystem.</td>
+          </tr>
+          <tr data-category="mixed">
+            <td><strong>Mixed</strong></td>
+            <td>Machu Picchu</td>
+            <td>Cusco Region, Peru</td>
+            <td>1983</td>
+            <td>15th-century Inca citadel in the Andes.</td>
+          </tr>
+          <tr data-category="mixed">
+            <td><strong>Mixed</strong></td>
+            <td>Khangchendzonga National Park</td>
+            <td>Sikkim, India</td>
+            <td>2016</td>
+            <td>Sacred Himalayan peaks and biodiversity zone.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Information Website | Dhanesh Hemawani (BTTC26O1041) | Web Technology Lab
+      (34261107)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

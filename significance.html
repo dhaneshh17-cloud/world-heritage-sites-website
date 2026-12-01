@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Historical Significance | World Heritage Sites Information Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Historical Significance &amp; XML Structure</h1>
+    <p>Understanding Why World Heritage Preservation Matters to Humanity</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Categories &amp; Locations</a></li>
+      <li><a href="significance.html" class="active">Historical Significance</a></li>
+      <li><a href="galleries.html">Galleries</a></li>
+      <li><a href="contact.html">Visitor Inquiry</a></li>
+      <li><a href="heritage-sites.xml">XML Data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="section-box">
+      <h2>Why UNESCO World Heritage Sites Are Historically Significant</h2>
+      <p>
+        World Heritage Sites represent irreplaceable milestones in human history, engineering, and natural evolution.
+        Protecting them under international law ensures their survival for future generations.
+      </p>
+      <ol>
+        <li><strong>Living Records of Ancient Civilizations:</strong> Monuments such as the Colosseum and Machu Picchu preserve ancient architectural knowledge.</li>
+        <li><strong>Biodiversity Conservation:</strong> Natural sites like the Great Barrier Reef protect fragile ecosystems and endangered species.</li>
+        <li><strong>Cultural Identity &amp; Education:</strong> Heritage sites inspire historical research, cultural pride, and global dialogue.</li>
+        <li><strong>Global Cooperation:</strong> Since the 1972 World Heritage Convention, member nations collaborate on funding and restoration.</li>
+      </ol>
+    </section>
+
+    <section class="section-box">
+      <h2>Historical Timeline of Key Heritage Milestones</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Era / Year</th>
+            <th>Milestone</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>80 AD</td>
+            <td>Completion of the Roman Colosseum</td>
+            <td>Iconic Flavian Amphitheatre inaugurated in Rome, Italy.</td>
+          </tr>
+          <tr>
+            <td>1450 AD</td>
+            <td>Construction of Machu Picchu</td>
+            <td>Inca Empire builds its mountain citadel in Peru.</td>
+          </tr>
+          <tr>
+            <td>1632–1653</td>
+            <td>Taj Mahal Built in Agra</td>
+            <td>Emperor Shah Jahan commissions the white marble mausoleum.</td>
+          </tr>
+          <tr>
+            <td>1972</td>
+            <td>UNESCO World Heritage Convention</td>
+            <td>International treaty adopted to identify and protect global heritage.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section class="section-box">
+      <h2>Well-Formed XML Data Structure (heritage-sites.xml)</h2>
+      <p>
+        Our website includes a well-formed XML file (<a href="heritage-sites.xml"><strong>heritage-sites.xml</strong></a>)
+        with a single root tag <code>&lt;worldHeritageSites&gt;</code>, properly nested child tags, and attributes:
+      </p>
+      <pre class="xml-preview">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;worldHeritageSites organization="UNESCO" totalListed="6"&gt;
+  &lt;site id="WHS01" category="Cultural" yearInscribed="1983"&gt;
+    &lt;name&gt;Taj Mahal&lt;/name&gt;
+    &lt;location&gt;Agra, Uttar Pradesh&lt;/location&gt;
+    &lt;country&gt;India&lt;/country&gt;
+    &lt;significance&gt;17th-century ivory-white marble mausoleum.&lt;/significance&gt;
+  &lt;/site&gt;
+&lt;/worldHeritageSites&gt;</pre>
+      <a href="heritage-sites.xml" class="btn-primary">Open Full XML File</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Information Website | Dhanesh Hemawani (BTTC26O1041) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

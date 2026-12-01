@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home | World Heritage Sites Information Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>World Heritage Sites Information Website</h1>
+    <p>Web Technology Lab (34261107) &bull; Dhanesh Hemawani (BTTC26O1041) &bull; MITS Gwalior</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="categories.html">Categories &amp; Locations</a></li>
+      <li><a href="significance.html">Historical Significance</a></li>
+      <li><a href="galleries.html">Galleries</a></li>
+      <li><a href="contact.html">Visitor Inquiry</a></li>
+      <li><a href="heritage-sites.xml">XML Data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="hero-banner">
+      <h2>Preserving Humanity's Shared Cultural &amp; Natural Treasures</h2>
+      <p>
+        A UNESCO World Heritage Site is a landmark or natural region protected under an international convention
+        administered by UNESCO for its Outstanding Universal Value to all humanity.
+      </p>
+      <a href="galleries.html" class="btn-primary">Explore Heritage Gallery</a>
+    </section>
+
+    <section class="section-box">
+      <h2>About This Project</h2>
+      <p>
+        This 5-page educational website is developed for the <strong>Web Technology Lab (34261107)</strong> project allocation
+        at <strong>Madhav Institute of Technology &amp; Science, Gwalior (B.Tech. CST, Section A, I Year, I Sem)</strong>.
+      </p>
+      <div class="card-row">
+        <article class="info-card">
+          <h3>1. UNESCO Categories</h3>
+          <p>Explore Cultural, Natural, and Mixed heritage classifications and browse the locations table.</p>
+          <a href="categories.html" class="btn-primary">View Categories</a>
+        </article>
+        <article class="info-card">
+          <h3>2. Historical Significance</h3>
+          <p>Understand why heritage conservation matters and inspect our well-formed XML dataset.</p>
+          <a href="significance.html" class="btn-primary">Read Significance</a>
+        </article>
+        <article class="info-card">
+          <h3>3. Photo Galleries</h3>
+          <p>Browse 6 iconic UNESCO monuments and natural wonders with category filters and favorites.</p>
+          <a href="galleries.html" class="btn-primary">Open Galleries</a>
+        </article>
+      </div>
+    </section>
+
+    
+    <section class="section-box">
+      <h2>Interactive Heritage Fact Explorer (JavaScript DOM)</h2>
+      <p>Click the button below to view interesting facts about UNESCO World Heritage Sites:</p>
+      <div class="fact-box">
+        <p id="fact-text">India is home to over 40 UNESCO World Heritage Sites, including the Taj Mahal and Khangchendzonga National Park.</p>
+      </div>
+      <button type="button" class="btn-primary" onclick="showNextHeritageFact()">Next Heritage Fact</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Heritage Sites Information Website | Dhanesh Hemawani (BTTC26O1041) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
